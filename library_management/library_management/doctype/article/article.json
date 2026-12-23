@@ -17,7 +17,8 @@
   "section_break_wydh",
   "description",
   "tab_2_tab",
-  "route"
+  "route",
+  "published"
  ],
  "fields": [
   {
@@ -52,7 +53,7 @@
    "fieldname": "status",
    "fieldtype": "Select",
    "label": "Status",
-   "options": "Issued\nAvailable"
+   "options": "Issue\nAvailable"
   },
   {
    "fieldname": "publisher",
@@ -76,15 +77,23 @@
    "fieldname": "route",
    "fieldtype": "Data",
    "label": "Route"
+  },
+  {
+   "default": "0",
+   "fieldname": "published",
+   "fieldtype": "Check",
+   "label": "Published "
   }
  ],
  "grid_page_length": 50,
+ "has_web_view": 1,
  "image_field": "image",
  "index_web_pages_for_search": 1,
+ "is_published_field": "published",
  "link_display_mode": "Search",
  "links": [],
- "modified": "2026-12-21 10:41:11.279271",
- "modified_by": "Administrator",
+ "modified": "2026-12-23 11:03:43.421564",
+ "modified_by": "dhavalepankaj2002@gmail.com",
  "module": "Library Management",
  "name": "Article",
  "naming_rule": "By fieldname",
@@ -124,6 +133,7 @@
    "share": 1
   }
  ],
+ "route": "Articles",
  "row_format": "Dynamic",
  "rows_threshold_for_grid_search": 20,
  "sort_field": "creation",
