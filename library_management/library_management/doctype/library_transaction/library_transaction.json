@@ -50,7 +50,7 @@
    "fieldname": "type",
    "fieldtype": "Select",
    "label": "Type",
-   "options": "Issued\nReturn"
+   "options": "Issue\nReturn"
   },
   {
    "fieldname": "date",
@@ -63,8 +63,8 @@
  "is_submittable": 1,
  "link_display_mode": "Search",
  "links": [],
- "modified": "2026-12-21 20:40:54.910192",
- "modified_by": "Administrator",
+ "modified": "2026-12-23 10:28:19.591693",
+ "modified_by": "dhavalepankaj2002@gmail.com",
  "module": "Library Management",
  "name": "Library Transaction",
  "naming_rule": "Expression",
